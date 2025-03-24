@@ -1,4 +1,9 @@
 This is a simplified diagram of the program structure.
+There are 3 main parts to understand.
+- Static rules loaded during setup
+- Setup code that creates the static data structures from the rules
+- Runtime that responds to user inputs 
+
 ![eliza](https://github.com/user-attachments/assets/71bd01c8-6588-4cd7-80af-b6385df6c714)
 
 ```dot
