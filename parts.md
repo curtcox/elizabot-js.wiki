@@ -38,65 +38,68 @@ The getInitial function returns a random greeting message at the start of a conv
 
 # Variable Descriptions
 
-# elizaInitials
+## elizaInitials
 The elizaInitials variable stores an array of possible greeting messages used at the start of a conversation. These phrases establish the bot's persona and create a welcoming atmosphere. The variety of initial messages helps prevent the bot from seeming repetitive across multiple conversations.
 
-# elizaFinals
+## elizaFinals
 The elizaFinals variable contains an array of closing or farewell messages used when ending a conversation. These phrases provide a sense of closure when the user indicates they want to end the interaction. The random selection from multiple options maintains conversational variety.
 
-# elizaQuits
-The elizaQuits variable holds phrases that trigger the end of a conversation when detected in user input. These keywords act as conversation terminators, allowing the bot to recognize when the user wants to stop talking. When matched, they set the quit flag and trigger a farewell response.
+## elizaQuits
+Te elizaQuits variable holds phrases that trigger the end of a conversation when detected in user input. These keywords act as conversation terminators, allowing the bot to recognize when the user wants to stop talking. When matched, they set the quit flag and trigger a farewell response.
 
-# elizaPres
+## elizaPres
 The elizaPres variable stores preprocessing transformations applied to user input before pattern matching. These transformations normalize variations in language to simplify pattern matching rules. Each entry consists of a pattern and its replacement, helping standardize input text.
 
-# elizaPosts
+## elizaPosts
 The elizaPosts variable contains post-processing transformations applied to captured parameters before they're inserted into responses. These transformations help correct grammar and phrasing when user input is integrated into bot responses. This ensures more natural-sounding integration of user language into replies.
 
 # elizaSynons
 The elizaSynons variable defines groups of words that should be treated as equivalent during pattern matching. These synonym sets allow a single pattern to match multiple variations of similar concepts. This expands the bot's vocabulary without requiring redundant pattern definitions.
 
-# elizaKeywords
+## elizaKeywords
 The elizaKeywords variable is the core knowledge base containing pattern-matching rules and their associated responses. Each entry includes a keyword, rank, decomposition patterns, and reassembly templates that determine how the bot responds to different inputs. This complex structure forms the linguistic heart of Eliza's conversational abilities.
 
-# elizaPostTransforms
+## elizaPostTransforms
 The elizaPostTransforms variable contains final transformations applied to complete responses before they're returned to the user. These patterns clean up grammar, formatting, and phrasing to ensure natural-sounding output. They act as a final polish layer for bot responses.
 
-# randomFunc
+## randomFunc
 The randomFunc variable stores a function that generates pseudorandom numbers used for selecting from multiple possible responses. This function enables controlled randomness that creates variation in bot replies. A seeded random function can be used to create reproducible conversations for testing.
 
-# mem
+## mem
 The mem array stores previous responses that have been marked for memory retention. This limited history allows the bot to refer back to previous conversation elements when direct pattern matches fail. This gives the illusion of conversational continuity and topic awareness.
 
-# memSize
+## memSize
 The memSize variable determines the maximum number of responses stored in memory. This limit prevents unbounded memory growth while maintaining enough history for conversational coherence. The default value of 20 balances memory capacity with performance considerations.
 
-# lastchoice
+## lastchoice
 The lastchoice array tracks which response was last selected for each pattern to avoid immediate repetition. This tracking enables the bot to cycle through alternative responses before repeating itself. This variability makes conversations feel more natural and less scripted.
 
-# capitalizeFirstLetter
+## capitalizeFirstLetter
 The capitalizeFirstLetter boolean determines whether response sentences begin with a capital letter. This formatting option ensures responses follow standard writing conventions. When enabled, it improves the perceived quality and professionalism of bot replies.
 
-# quit
+## quit
 The quit flag indicates whether a termination phrase has been detected in user input. When set to true, it signals that the conversation should end. This state variable helps manage conversation flow and appropriate termination.
 
-# sentence
+## sentence
 The sentence variable holds the current user input being processed after normalization. It serves as the primary text that pattern matching rules are applied against. This variable represents the current conversational context from the user's perspective.
 
-# _dataParsed
+## _dataParsed
 The _dataParsed boolean indicates whether the initial data structures have been processed into their operational forms. This flag prevents redundant initialization when creating multiple bot instances. Once set to true, it indicates the bot is ready for conversation.
 
-# debug
+## debug
 The debug boolean enables or disables detailed logging of pattern matching and response selection. When enabled, it outputs information about which patterns matched and why certain responses were selected. This diagnostic tool helps understand and troubleshoot the bot's behavior.
 
-# pres
+## pres
 The pres object maps input patterns to their replacements during preprocessing. These transformations standardize input text before pattern matching occurs. This processed mapping is derived from elizaPres during initialization.
 
-# posts
+## posts
 The posts object maps captured parameter patterns to their replacements during response generation. These transformations correct grammar and phrasing when incorporating user language into responses. This processed mapping is derived from elizaPosts during initialization.
 
-# preExp
+## preExp
 The preExp regular expression combines all preprocessing patterns into a single efficient matcher. This compiled expression enables quick identification of text requiring preprocessing. It optimizes the input normalization process.
 
-# postExp
+## postExp
 The postExp regular expression combines all post-processing patterns into a single efficient matcher. This compiled expression enables quick identification of parameters requiring transformation. It optimizes the response generation process when incorporating user language.
+
+# See
+- [[Structure]]
