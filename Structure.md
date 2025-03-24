@@ -1,3 +1,6 @@
+This is a simplified diagram of the program structure.
+![eliza](https://github.com/user-attachments/assets/71bd01c8-6588-4cd7-80af-b6385df6c714)
+
 ```dot
 digraph ElizaBotDiagram {
     // Graph styling
